@@ -1,0 +1,1 @@
+樱桃（Cherry）下载地址：[立即下载](http://shouji.360tpcdn.com/160226/d89d62362295136ff0f0e4ba73fb9767/com.lovetongren.android_20160226.apk)
